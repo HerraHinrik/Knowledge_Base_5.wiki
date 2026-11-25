@@ -12,7 +12,7 @@
 | rm          | Delete              |
 | rm -rf      | Force delete        |                 
 | man         | show the manual     |
-|-----------------------------------|
+
 
 
 
