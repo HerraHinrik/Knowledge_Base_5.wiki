@@ -6,6 +6,7 @@
 * [[1.1 Foundations, Principles & Threats]]
 * [[1.2 Attack Surfaces, Malware and Defense]]
 * [[1.3 Historical Incidents and Vulnerability Management]]
+* [[1.4 Virtualization and Infrastructure Security]]
 
 ### 2. Terminology Glossary
 * [[2. Terminology Glossary]]
