@@ -1,7 +1,14 @@
 ### Overview
 * [[Home]]
 
-### Knowledge Base
-* [[Getting Started]]
-* [[Reference Notes]]
-* [[Troubleshooting]]
+### 1. Collaborative Lecture Notes
+* [[1. Collaborative Lecture Notes]]
+
+### 2. Terminology Glossary
+* [[2. Terminology Glossary]]
+
+### 3. Online Resources Library
+* [[3. Online Resources Library]]
+
+### 4. Tools & Commands Compendium
+* [[4. Tools & Commands Compendium]]
