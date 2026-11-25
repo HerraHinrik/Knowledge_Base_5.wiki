@@ -1,1 +1,0 @@
-A library of useful resources (articles, official documentation, tutorials, research papers, vulnerability databases such as NVD / CVE Details / Exploit-DB, industry reports). Each entry: Resource Name, URL, Brief Description, Relevance to the Course, and Keywords/Tags.
