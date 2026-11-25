@@ -2,7 +2,7 @@
 * [[Home]]
 
 ### 1. Collaborative Lecture Notes
-* [[1.0 description and overview]
+* [[1.0 description and overview]]
 * [[1.1 Foundations, Principles & Threats]]
 
 ### 2. Terminology Glossary
