@@ -1,4 +1,6 @@
 
+###  Navigation & File Manipulation 
+
 | the command |      what it does   |
 |------------:|---------------------|
 | pwd         | Print Directory     |
@@ -12,6 +14,16 @@
 | rm -rf      | Force delete        |                 
 | man         | show the manual     |
 
+###  Reading & Searching 
 
-
+| the command      |      what it does   |
+|-----------------:|---------------------|
+| cat              | Print Directory     |
+| less             | List files          |         
+| head -n 10       | List Hidden Files   |
+| tail -n 10       | Change Dir          |
+| tail -f          | Create File         |
+| grep "txt"       | Copy                |                     
+| find . -name "X" | Move/Rename         |
+| grep -R "txt"    | Delete              |
 
