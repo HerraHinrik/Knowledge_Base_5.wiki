@@ -120,7 +120,7 @@
           <tr>
             <td align="center"><code>tr</code></td>
             <td> Swaps or deletes single characters. (not words) </td>
-            <td> tr 'old' 'new' Ex: Uppercase echo "hi" | tr 'a-z' 'A-Z'  <- changes all letters from lower to upper </td>
+            <td> tr 'old' 'new' Ex: Uppercase echo "hi" | tr 'a-z' 'A-Z' </td>
           </tr>
           <tr>
             <td align="center"><code>sed</code></td>
