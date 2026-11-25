@@ -4,6 +4,7 @@
 ### 1. Collaborative Lecture Notes
 * [[1.0 description and overview]]
 * [[1.1 Foundations, Principles & Threats]]
+* [[1.2 Attack Surfaces, Malware and Defense]]
 
 ### 2. Terminology Glossary
 * [[2. Terminology Glossary]]
