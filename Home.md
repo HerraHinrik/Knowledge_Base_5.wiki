@@ -1,4 +1,6 @@
-Welcome to the Knowledge_Base_5 wiki!
+# Discription
+
+This is a student-built, collaborative cybersecurity knowledge base created for the 3-week Introduction to Cyber Security course at Reykjavík University (Fall 2026). Here, our team compiles lecture notes, study guides, and external resources gathered throughout the course.
 
 ***
 # team-members 
