@@ -1,5 +1,4 @@
-| Navigation & File Manipulation    |
-|-----------------------------------|
+
 | the command |      what it does   |
 |------------:|---------------------|
 | pwd         | Print Directory     |
