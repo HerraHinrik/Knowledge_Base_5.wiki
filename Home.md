@@ -3,7 +3,7 @@
 This is a student-built, collaborative cybersecurity knowledge base created for the 3-week Introduction to Cyber Security course at Reykjavík University (Fall 2026). Here, our team compiles lecture notes, study guides, and external resources gathered throughout the course.
 
 ***
-# team-members 
+# Team members 
 This is the knowledge base wiki for team 5 
 
 |      | Team members names                 |
