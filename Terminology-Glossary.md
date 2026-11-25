@@ -1,1 +1,0 @@
-A glossary of important terms. Each entry: Term, Definition (clear and accurate), Context/Example, and Related Concepts.
