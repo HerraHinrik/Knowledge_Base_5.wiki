@@ -100,3 +100,29 @@
     </td>
   </tr>
 </table>
+
+
+***
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>Text Processing</h3>
+      <table>
+        <thead>
+          <tr>
+            <th align="center">the command</th>
+            <th align="center">what it does</th>
+            <th align="center">Example</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td align="center"><code>tr</code></td>
+            <td> Swaps or deletes single characters. (not words) </td>
+            <td> tr 'old' 'new' Ex: Uppercase echo "hi" | tr 'a-z' 'A-Z'  <- changes all letters from lower to upper </td>
+          </tr>
+        </tbody>
+      </table>
+  </tr>
+</table>
