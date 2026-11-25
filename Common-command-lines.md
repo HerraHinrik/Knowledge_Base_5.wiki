@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td valign="top">
-      <h3>Navigation &amp; File Manipulation</h3>
+      <h3>Navigation and File Manipulation</h3>
       <table>
         <thead>
           <tr>
@@ -54,7 +54,7 @@
       </table>
     </td>
     <td valign="top">
-      <h3>Reading &amp; Searching</h3>
+      <h3>Reading and Searching</h3>
       <table>
         <thead>
           <tr>
