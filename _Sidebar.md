@@ -13,6 +13,7 @@
 
 ### 3. Online Resources Library
 * [[3. Online Resources Library]]
+* [[3.1 Links to concepts]]
 
 ### 4. Tools & Commands Compendium
 * [[4. Tools & Commands Compendium]]
