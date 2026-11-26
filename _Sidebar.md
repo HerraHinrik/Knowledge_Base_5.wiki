@@ -17,5 +17,5 @@
 
 ### 4. Tools & Commands Compendium
 * [[4.0 Discription]]
-* [[4.1 Basic commanline commands]]
+* [[4.1 Basic command‐line commands]]
 * [[4.2 Combining commands]]
