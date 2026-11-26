@@ -16,4 +16,4 @@
 * [[3.1 Links to concepts]]
 
 ### 4. Tools & Commands Compendium
-* [[4. Tools & Commands Compendium]]
+* [[4.0 Tools & Commands Compendium Discription]
