@@ -9,7 +9,7 @@
 * [[1.4 Virtualization and Infrastructure Security]]
 
 ### 2. Terminology Glossary
-* [[2. Terminology Glossary]]
+* [[2.0 Terminology Glossary Discription]]
 
 ### 3. Online Resources Library
 * [[3.0 Online Resources Library Discription]]
