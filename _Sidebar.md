@@ -12,7 +12,7 @@
 * [[2. Terminology Glossary]]
 
 ### 3. Online Resources Library
-* [[3. Online Resources Library]]
+* [[3.0 Online Resources Library Discription]]
 * [[3.1 Links to concepts]]
 
 ### 4. Tools & Commands Compendium
