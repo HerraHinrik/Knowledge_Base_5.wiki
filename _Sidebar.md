@@ -1,5 +1,6 @@
 ### Overview
 * [[Home]]
+* [[0.1 Github wiki setup]]
 
 ### 1. Collaborative Lecture Notes
 * [[1.0 Discription]]
