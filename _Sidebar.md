@@ -8,6 +8,7 @@
 * [[1.2 Attack Surfaces, Malware and Defense]]
 * [[1.3 Historical Incidents and Vulnerability Management]]
 * [[1.4 Virtualization and Infrastructure Security]]
+* [[1.5 OSINT and OPSEC]]
 
 ### 2. Terminology Glossary
 * [[2.0 Discription]]
