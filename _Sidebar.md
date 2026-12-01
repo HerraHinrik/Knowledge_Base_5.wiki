@@ -21,3 +21,10 @@
 * [[4.0 Discription]]
 * [[4.1 Basic command‐line commands]]
 * [[4.2 Combining commands]]
+
+
+### 5. Lab Sessions - Overview and explanations
+* [[1.0 Patch Management]]
+*[[1.0 Patch Management]]
+*[[1.0 Patch Management]]
+*[[1.0 Patch Management]]
