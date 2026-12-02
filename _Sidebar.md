@@ -3,7 +3,7 @@
 * [[0.1 Github wiki setup]]
 
 ### 1. Collaborative Lecture Notes
-* [[1.00 - Discription]]
+* [[1.00: Discription]]
 * [[1.01 - Foundations, Principles & Threats]]
 * [[1.02 - Attack Surfaces, Malware and Defense]]
 * [[1.03 - Historical Incidents and Vulnerability Management]]
