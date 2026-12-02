@@ -10,6 +10,7 @@
 * [[1.4 Virtualization and Infrastructure Security]]
 * [[1.5 OSINT and OPSEC]]
 * [[1.7 Networks]]
+* [[1.8 Web Security]]
 
 ### 2. Terminology Glossary
 * [[2.0 Discription]]
