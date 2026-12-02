@@ -8,7 +8,8 @@
 * [[1.02 Attack Surfaces, Malware and Defense]]
 * [[1.03 Historical Incidents and Vulnerability Management]]
 * [[1.04 Virtualization and Infrastructure Security]]
-* [[1.05 OSINT and OPSEC]]
+* [[1.05 Cryptography]]
+* [[1.06 OSINT and OPSEC]]
 * [[1.07 Networks]]
 * [[1.08 Web Security]]
 
