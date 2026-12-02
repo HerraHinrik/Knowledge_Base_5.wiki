@@ -26,10 +26,10 @@
 
 
 ### 5. Lab Sessions - Overview and explanations
-* [[1.0 Patch Management]]
-* [[2.0 Virtualization]]
-* [[3.0 Scavenger Hunting]]
-* [[4.0 Monitoring; Logging & Reporting]]
-* [[5.0 Privilege Escalation]]
-* [[6.0 Open-Source Intelligence]]
-* [[7.0 Network Scanning]]
+* [[5.01 Patch Management]]
+* [[5.02 Virtualization]]
+* [[5.03 Scavenger Hunting]]
+* [[5.04 Monitoring; Logging & Reporting]]
+* [[5.05 Privilege Escalation]]
+* [[5.06 Open-Source Intelligence]]
+* [[5.07 Network Scanning]]
