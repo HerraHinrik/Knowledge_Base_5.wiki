@@ -4,13 +4,13 @@
 
 ### 1. Collaborative Lecture Notes
 * [[1.00: Discription]]
-* [[1.01 - Foundations, Principles & Threats]]
-* [[1.02 - Attack Surfaces, Malware and Defense]]
-* [[1.03 - Historical Incidents and Vulnerability Management]]
-* [[1.04 - Virtualization and Infrastructure Security]]
-* [[1.05 - OSINT and OPSEC]]
-* [[1.07 - Networks]]
-* [[1.08 - Web Security]]
+* [[1.01: Foundations, Principles & Threats]]
+* [[1.02: Attack Surfaces, Malware and Defense]]
+* [[1.03: Historical Incidents and Vulnerability Management]]
+* [[1.04: Virtualization and Infrastructure Security]]
+* [[1.05: OSINT and OPSEC]]
+* [[1.07: Networks]]
+* [[1.08: Web Security]]
 
 ### 2. Terminology Glossary
 * [[2.0 Discription]]
