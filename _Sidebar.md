@@ -12,7 +12,7 @@
 * [[1.06 OSINT and OPSEC]]
 * [[1.07 Networks]] 
   * [[1.07.1 TCP]]
-  * [[1.07.1 UDP]]
+  * [[1.07.2 UDP]]
 * [[1.08 Web Security]]
 
 ### 2. Terminology Glossary
