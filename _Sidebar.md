@@ -39,13 +39,13 @@
 
 </details>
 
+
 <details open>
 <summary><h2>4. Tools & Commands Compendium</h2></summary>
 
 * [[4.0 Discription]]
 * [[4.1 Basic command‐line commands]]
 * [[4.2 Combining commands]]
-
 </details>
 
 <details open>
@@ -58,12 +58,10 @@
 * [[5.05 Privilege Escalation]]
 * [[5.06 Open-Source Intelligence]]
 * [[5.07 Network Scanning]]
-
 </details>
 
 <details open>
 <summary><h2>Quizzes</h2></summary>
 
 * [[Quiz 1 Introduction]]
-
 </details>
