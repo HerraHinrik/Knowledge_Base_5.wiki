@@ -1,7 +1,11 @@
-### Overview
+<details open>
+<summary><h2>Overviews</h2></summary>
+
 * [[Home]]
 * [[0.1 Github wiki setup]]
+</details>
 
+***
 <details open>
 <summary><h2>1. Collaborative Lecture Notes</h2></summary>
 
@@ -20,6 +24,7 @@
 
 </details>
 
+***
 <details open>
 <summary><h2>2. Terminology Glossary</h2></summary>
 
@@ -31,6 +36,7 @@
 
 </details>
 
+***
 <details open>
 <summary><h2>3. Online Resources Library</h2></summary>
 
@@ -39,7 +45,7 @@
 
 </details>
 
-
+***
 <details open>
 <summary><h2>4. Tools & Commands Compendium</h2></summary>
 
@@ -49,7 +55,8 @@
 
 </details>
 
-<details open>
+***
+<details>
 <summary><h2>5. Lab Sessions - Overview and explanations</h2></summary>
 
 * [[5.01 Patch Management]]
@@ -62,7 +69,8 @@
 
 </details>
 
-<details open>
+***
+<details>
 <summary><h2>Quizzes</h2></summary>
 
 * [[Quiz 1 Introduction]]
