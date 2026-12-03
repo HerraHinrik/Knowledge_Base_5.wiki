@@ -1,13 +1,11 @@
 <details open>
-<summary><big><big><strong>Overviews</strong></big></big></summary>
+<summary><h4>Overviews</h4></summary>
 
 * [[Home]]
 * [[0.1 Github wiki setup]]
 </details>
-
-***
 <details open>
-<summary><big><big><strong>1. Collaborative Lecture Notes</strong></big></big></summary>
+<summary><h4>1. Collaborative Lecture Notes</h4></summary>
 
 * [[1.00 Discription]]
 * [[1.01 Foundations, Principles & Threats]]
@@ -23,8 +21,6 @@
 * [[1.09 AI Security]]
 
 </details>
-
-***
 <details>
 <summary><h4>2. Terminology Glossary</h4></summary>
 
@@ -35,8 +31,6 @@
 * [[2.4 AI terminology]]
 
 </details>
-
-***
 <details>
 <summary><h4>3. Online Resources Library</h4></summary>
 
@@ -44,8 +38,6 @@
 * [[3.1 Links to concepts]]
 
 </details>
-
-***
 <details>
 <summary><h4>4. Tools & Commands Compendium</h4></summary>
 
@@ -54,8 +46,6 @@
 * [[4.2 Combining commands]]
 
 </details>
-
-***
 <details>
 <summary><h4>5. Lab Sessions - Overview and explanations</h4></summary>
 
@@ -68,11 +58,8 @@
 * [[5.07 Network Scanning]]
 
 </details>
-
-***
 <details>
-<summary><big><strong>Quizzes</strong></big></summary>
+<summary><h4>Quizzes</h4></summary>
 
 * [[Quiz 1 Introduction]]
-
 </details>
