@@ -71,7 +71,7 @@
 
 ***
 <details>
-<summary><h4>Quizzes</h4></summary>
+<summary><big><strong>Quizzes</strong></big></summary>
 
 * [[Quiz 1 Introduction]]
 
