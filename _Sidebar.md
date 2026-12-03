@@ -4,6 +4,7 @@
 
 <details open>
 <summary><strong>1. Collaborative Lecture Notes</strong></summary>
+
 * [[1.00 Discription]]
 * [[1.01 Foundations, Principles & Threats]]
 * [[1.02 Attack Surfaces, Malware and Defense]]
