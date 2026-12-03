@@ -38,4 +38,4 @@
 * [[5.07 Network Scanning]]
 
 ### Quizzes
-* [[Quiz One: Introduction]]
+* [[Quiz 1: Introduction]]
