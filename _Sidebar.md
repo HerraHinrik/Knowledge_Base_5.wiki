@@ -3,7 +3,7 @@
 * [[0.1 Github wiki setup]]
 
 <details open>
-<summary><h2>1. Collaborative Lecture Notes</h2></summary>
+<summary><strong>1. Collaborative Lecture Notes</strong></summary>
 
 * [[1.00 Discription]]
 * [[1.01 Foundations, Principles & Threats]]
@@ -19,39 +19,35 @@
   * [[1.07.4 UDP]]
 * [[1.08 Web Security]]
 * [[1.09 AI Security]]
-
 </details>
 
-<details open>
-<summary><h2>2. Terminology Glossary</h2></summary>
+<details>
+<summary><strong>2. Terminology Glossary</strong></summary>
 
 * [[2.0 Discription]]
 * [[2.1 General]]
 * [[2.2 Infrastructure Security]]
 * [[2.3 Networks and  Web Security]]
 * [[2.4 AI terminology]]
-
 </details>
 
-<details open>
+<details>
 <summary><strong>3. Online Resources Library</strong></summary>
 
 * [[3.0 Discription]]
 * [[3.1 Links to concepts]]
-
 </details>
 
-<details open>
-<summary><h2>4. Tools & Commands Compendium</h2></summary>
+<details>
+<summary><strong>4. Tools & Commands Compendium</strong></summary>
 
 * [[4.0 Discription]]
 * [[4.1 Basic command‐line commands]]
 * [[4.2 Combining commands]]
-
 </details>
 
-<details open>
-<summary><h2>5. Lab Sessions - Overview and explanations</h2></summary>
+<details>
+<summary><strong>5. Lab Sessions - Overview and explanations</strong></summary>
 
 * [[5.01 Patch Management]]
 * [[5.02 Virtualization]]
@@ -60,12 +56,10 @@
 * [[5.05 Privilege Escalation]]
 * [[5.06 Open-Source Intelligence]]
 * [[5.07 Network Scanning]]
-
 </details>
 
-<details open>
-<summary><h2>Quizzes</h2></summary>
+<details>
+<summary><strong>Quizzes</strong></summary>
 
 * [[Quiz 1 Introduction]]
-
 </details>
