@@ -46,15 +46,6 @@
 * [[Quiz 1 Introduction]]
 
 
-<details>
-<summary>Core</summary>
-<p>
-[`New-Logger`](New-Logger)
- 
-[`Start-Logger`](Start-Logger)
- 
-[`Set-MinimumLevel`](Set-MinimumLevel)
- 
-[`Close-Logger`](Close-Logger)
-</p>
-</details>
+### Overview
+- [[Home]]
+- [[GitHub Wiki Setup]]
