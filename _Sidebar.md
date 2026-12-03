@@ -1,5 +1,5 @@
 <details open>
-<summary><h4>Overviews</h4></summary>
+<summary><big><big><strong>Overviews</strong></big></big></summary>
 
 * [[Home]]
 * [[0.1 Github wiki setup]]
@@ -7,7 +7,7 @@
 
 ***
 <details open>
-<summary><h4>1. Collaborative Lecture Notes</h4></summary>
+<summary><big><big><strong>1. Collaborative Lecture Notes</strong></big></big></summary>
 
 * [[1.00 Discription]]
 * [[1.01 Foundations, Principles & Threats]]
