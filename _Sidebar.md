@@ -1,11 +1,11 @@
 <details open>
-<summary><h4>Overviews</h4></summary>
+<summary><strong>Overviews</strong></summary>
 
 * [[Home]]
 * [[0.1 Github wiki setup]]
 </details>
 <details open>
-<summary><h4>1. Collaborative Lecture Notes</h4></summary>
+<summary><strong>1. Collaborative Lecture Notes</strong></summary>
 
 * [[1.00 Discription]]
 * [[1.01 Foundations, Principles & Threats]]
@@ -22,7 +22,7 @@
 
 </details>
 <details>
-<summary><h4>2. Terminology Glossary</h4></summary>
+<summary><strong>2. Terminology Glossary</strong></summary>
 
 * [[2.0 Discription]]
 * [[2.1 General]]
@@ -32,14 +32,14 @@
 
 </details>
 <details>
-<summary><h4>3. Online Resources Library</h4></summary>
+<summary><strong>3. Online Resources Library</strong></summary>
 
 * [[3.0 Discription]]
 * [[3.1 Links to concepts]]
 
 </details>
 <details>
-<summary><h4>4. Tools & Commands Compendium</h4></summary>
+<summary><strong>4. Tools & Commands Compendium</strong></summary>
 
 * [[4.0 Discription]]
 * [[4.1 Basic command‐line commands]]
@@ -47,7 +47,7 @@
 
 </details>
 <details>
-<summary><h4>5. Lab Sessions - Overview and explanations</h4></summary>
+<summary><strong>5. Lab Sessions - Overview and explanations</strong></summary>
 
 * [[5.01 Patch Management]]
 * [[5.02 Virtualization]]
@@ -59,7 +59,7 @@
 
 </details>
 <details>
-<summary><h4>Quizzes</h4></summary>
+<summary><strong>Quizzes</strong></summary>
 
 * [[Quiz 1 Introduction]]
 </details>
