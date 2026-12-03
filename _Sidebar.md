@@ -2,7 +2,8 @@
 * [[Home]]
 * [[0.1 Github wiki setup]]
 
-### 1. Collaborative Lecture Notes
+<details open>
+<summary><strong>1. Collaborative Lecture Notes</strong></summary>
 * [[1.00 Discription]]
 * [[1.01 Foundations, Principles & Threats]]
 * [[1.02 Attack Surfaces, Malware and Defense]]
@@ -15,6 +16,8 @@
   * [[1.07.2 UDP]]
 * [[1.08 Web Security]]
 * [[1.09 AI Security]]
+
+</details>
 
 ### 2. Terminology Glossary
 * [[2.0 Discription]]
@@ -45,7 +48,3 @@
 ### Quizzes
 * [[Quiz 1 Introduction]]
 
-
-### Overview
-- [[Home]]
-- [[GitHub Wiki Setup]]
