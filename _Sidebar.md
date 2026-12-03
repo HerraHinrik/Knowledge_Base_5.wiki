@@ -18,6 +18,7 @@
 
 ### 2. Terminology Glossary
 * [[2.0 Discription]]
+* [[2.3 AI terminology]]
 
 ### 3. Online Resources Library
 * [[3.0 Discription]]
