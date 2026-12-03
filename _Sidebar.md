@@ -20,16 +20,25 @@
 
 </details>
 
-### 2. Terminology Glossary
+<details open>
+<summary><strong>2. Terminology Glossary</strong></summary>
+
 * [[2.0 Discription]]
 * [[2.1 General]]
 * [[2.2 Infrastructure Security]]
 * [[2.3 Networks and  Web Security]]
 * [[2.4 AI terminology]]
 
+</details>
+
+<details open>
+<summary><strong>2. Terminology Glossary</strong></summary>
+
 ### 3. Online Resources Library
 * [[3.0 Discription]]
 * [[3.1 Links to concepts]]
+
+</details>
 
 ### 4. Tools & Commands Compendium
 * [[4.0 Discription]]
