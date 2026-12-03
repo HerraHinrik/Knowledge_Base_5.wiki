@@ -66,7 +66,7 @@
 
 
 <details open>
-  <summary><b>Section 1</b></summary>
+  <summary><strong>Section 1</strong></summary>
   <a href="Page-1">Page 1</a><br>
   <a href="Page-2">Page 2</a>
 </details><details>
