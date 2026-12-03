@@ -18,7 +18,10 @@
 
 ### 2. Terminology Glossary
 * [[2.0 Discription]]
-* [[2.3 AI terminology]]
+* [[2.1 General]
+* [[2.2 Infrastructure Security]]
+* [[2.3 Networks and  Web Security]]
+* [[2.4 AI terminology]]
 
 ### 3. Online Resources Library
 * [[3.0 Discription]]
