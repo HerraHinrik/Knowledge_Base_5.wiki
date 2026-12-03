@@ -32,21 +32,25 @@
 </details>
 
 <details open>
-<summary><strong>2. Terminology Glossary</strong></summary>
+<summary><strong>3. Online Resources Library</strong></summary>
 
-### 3. Online Resources Library
 * [[3.0 Discription]]
 * [[3.1 Links to concepts]]
 
 </details>
 
-### 4. Tools & Commands Compendium
+<details open>
+<summary><strong>4. Tools & Commands Compendium</strong></summary>
+
 * [[4.0 Discription]]
 * [[4.1 Basic command‐line commands]]
 * [[4.2 Combining commands]]
 
+</details>
 
-### 5. Lab Sessions - Overview and explanations
+<details open>
+<summary><strong>5. Lab Sessions - Overview and explanations</strong></summary>
+
 * [[5.01 Patch Management]]
 * [[5.02 Virtualization]]
 * [[5.03 Scavenger Hunting]]
@@ -55,6 +59,11 @@
 * [[5.06 Open-Source Intelligence]]
 * [[5.07 Network Scanning]]
 
-### Quizzes
+</details>
+
+<details open>
+<summary><strong>Quizzes</strong></summary>
+
 * [[Quiz 1 Introduction]]
 
+</details>
