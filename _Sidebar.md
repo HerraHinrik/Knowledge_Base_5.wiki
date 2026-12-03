@@ -1,5 +1,5 @@
 <details open>
-<summary><strong>Overviews</strong></summary>
+<summary><big><strong>Overviews</strong></big></summary>
 
 * [[Home]]
 * [[0.1 Github wiki setup]]
