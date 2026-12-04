@@ -20,6 +20,7 @@
 * [[1.08 Web Security]]
 * [[1.09 AI Security]]
 * [[1.10 Binary Exploitation]]
+  * [[1.10.1 memory]]
 </details>
 
 <details>
