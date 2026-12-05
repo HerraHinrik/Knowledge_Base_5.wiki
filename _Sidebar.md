@@ -65,4 +65,5 @@
 <summary><strong>Quizzes</strong></summary>
 
 * [[Quiz 1 Introduction]]
+* [[Quiz 2: Virtualization]]
 </details>
