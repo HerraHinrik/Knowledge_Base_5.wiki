@@ -1,6 +1,6 @@
 <h3>1. What is the definition of the "attack surface"? <h3/>
 Answer: The sum of all potential vulnerabilities in a system where an attacker could try to subvert its intended purpose.
-<h3>2. A CVE is published with a CVSS score of 9.8. What does that tell you about a machine you administer? <h2/>
+<h3>2. A CVE is published with a CVSS score of 9.8. What does that tell you about a machine you administer? <h3/>
 Answer: It says the flaw is severe in general, not that your machine is at risk.
 <h3>3. Which of these are true of cyber defence? <h3/>
 Answer 1: Secures technical infrastructure through threat-hunting and deception. <br>
