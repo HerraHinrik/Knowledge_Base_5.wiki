@@ -21,6 +21,7 @@
 * [[1.09 AI Security]]
 * [[1.10 Binary Exploitation]]
   * [[1.10.1 Memory Layout]]
+* [[1.11 Principles of Defence]]
 </details>
 
 <details>
