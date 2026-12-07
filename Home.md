@@ -6,17 +6,17 @@ This is a student-built, collaborative cybersecurity knowledge base created for 
 # Team members
 
 |      | Team members names                 |ID|
-|-----:|------------------------------------:||-------:|
-|     1| Andri Már Kristjánsson             ||
+|-----:|------------------------------------:|-------:|
+|     1| Andri Már Kristjánsson             | |
 |     2| Aron Smári Sæmundsson              | |        
-|     3| Baldur Máni Pálmason (He/Him)      ||
-|     4| Benno Biller                       ||
-|     5| Eric Zhou Jónsson                  ||
+|     3| Baldur Máni Pálmason (He/Him)      | |
+|     4| Benno Biller                       | |
+|     5| Eric Zhou Jónsson                  | |
 |     6| Hákon Garðar Gauksson (They/Them)  | |                    
 |     7| Hinrik Gylfason (He/Him)           |hinrikg25|
-|     8| Kári Árnason                       ||
+|     8| Kári Árnason                       | |
 |     9| Mist Rósantsdóttir (She/Her)       | |                
-|    10| Þorbjörg Halldóra Gunnarsdóttir    ||
+|    10| Þorbjörg Halldóra Gunnarsdóttir    | |
 
 
 
