@@ -69,9 +69,9 @@
 <details>
 <summary><strong>Quizzes</strong></summary>
 
-* [[Quiz 1: Introduction]]
-* [[Quiz 2: Virtualization]]
-* [[Quiz 3: Command Line]]
+* [[Quiz 1 Introduction]]
+* [[Quiz 2 Virtualization]]
+* [[Quiz 3 Command Line]]
 * [[Quiz 4: OS]]
 * [[Quiz 5: Cryptography]]
 * [[Quiz 6: OSINT (Open-Source Intelligence)/OPSEC]]
