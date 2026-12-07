@@ -48,6 +48,10 @@
 * [[4.0 Discription]]
 * [[4.1 Basic command‐line commands]]
 * [[4.2 Combining commands]]
+* [[4.3 Vulnerability Scanning/Assessment (Nmap, Nikto, OpenVAS)]] 
+* [[4.4 Hardening (firewall config, access control, secure coding)]]
+* [[4.5 Detection/Monitoring (log analysis with grep, awk, network sniffers)]]
+* [[4.6 Forensics/Incident Response (dd, Autopsy, Volatility, Wireshark)]] 
 </details>
 
 <details>
