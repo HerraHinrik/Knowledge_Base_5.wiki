@@ -68,7 +68,7 @@
 </details>
 
 <details>
-<summary><strong>Quizzes</strong></summary>
+<summary><strong>6. Quizzes</strong></summary>
 
 * [[Quiz 1; Introduction]]
 * [[Quiz 2; Virtualization]]
