@@ -6,7 +6,7 @@ This is a student-built, collaborative cybersecurity knowledge base created for 
 # Team members
 
 |      | Team members names                 |ID|
-|-----:|------------------------------------:||-------|
+|-----:|------------------------------------:||-------:|
 |     1| Andri Már Kristjánsson             ||
 |     2| Aron Smári Sæmundsson              | |        
 |     3| Baldur Máni Pálmason (He/Him)      ||
