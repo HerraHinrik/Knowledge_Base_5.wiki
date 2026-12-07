@@ -18,6 +18,13 @@ This is a student-built, collaborative cybersecurity knowledge base created for 
 |     9| Mist Rósantsdóttir (She/Her)       |mist25|                
 |    10| Þorbjörg Halldóra Gunnarsdóttir    |thorbjorg25|
 
-
-
+# Wiki Structure
+The Wiki is structured into chapters that feature subchapters for each respective subject. 
+The Chapters are as follows:
+1. Collaborative Lecture Notes
+2. Terminology Glossary
+3. Online Resources Library
+4. Tools & Commands Compendium
+5. Lab Sessions - Overview and explanations
+6. Quizzes
 
