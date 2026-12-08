@@ -81,4 +81,5 @@
 * [[Quiz 9: LLM Security]]
 * [[Quiz 10: Binary Exploration and Buffer Overflow]]
 * [[Quiz 11: Principles of Defense]]
+* [[Quiz 12: Threat Modeling]]
 </details>
