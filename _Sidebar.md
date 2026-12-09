@@ -80,4 +80,5 @@
 * [[Quiz 10; Binary Exploration and Buffer Overflow]]
 * [[Quiz 11; Principles of Defense]]
 * [[Quiz 12; Threat Modeling]]
+* [[Quiz 13; AI Agents]]
 </details>
