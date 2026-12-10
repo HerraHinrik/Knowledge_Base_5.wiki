@@ -20,3 +20,6 @@
 **Answer:** To alter the logo slightly for people while misleading the discriminator.
 
 ### 7. In the user study, each phishing page differed from its benign twin only in the logo. When participants correctly identified one as phishing, what did they say had influenced them?
+**Answer:** Reasons other than the logo
+
+
