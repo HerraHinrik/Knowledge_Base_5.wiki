@@ -12,3 +12,5 @@
 ### 4. Which of the following methods were demonstrated as ways to evade feature-based detectors?
 **Answer 1:** Modifying the HTML code (e.g., adding hidden text or "perturbations"). <br>
 **Answer 2:** Changing the URL (e.g., using a legitimate-sounding subdomain).
+
+### 5. What is a major limitation of reference-based (visual similarity) detectors?
