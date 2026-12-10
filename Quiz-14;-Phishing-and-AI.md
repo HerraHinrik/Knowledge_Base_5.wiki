@@ -15,3 +15,5 @@
 
 ### 5. What is a major limitation of reference-based (visual similarity) detectors?
 **Answer:** They can only protect the brands on their own reference list.
+
+### 6. The presentation introduces "Generative Adversarial Perturbations" (GAP) as a method to evade reference-based detectors. What is the goal of this specific attack?
