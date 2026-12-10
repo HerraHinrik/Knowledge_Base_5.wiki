@@ -86,4 +86,5 @@
 * [[Quiz 11; Principles of Defense]]
 * [[Quiz 12; Threat Modeling]]
 * [[Quiz 13; AI Agents]]
+* [[Quiz 14; Phishing and AI]]
 </details>
