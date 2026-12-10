@@ -20,6 +20,7 @@
 * [[1.10 Binary Exploitation]]
   * [[1.10.1 Memory Layout]]
 * [[1.11 Principles of Defence]]
+* [[1.13 AI Agents]]
 </details>
 
 <details>
