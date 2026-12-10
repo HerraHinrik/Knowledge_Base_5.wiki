@@ -8,3 +8,5 @@
 **Answer 1:** The reputation of the webpage (e.g., Google indexing age). <br>
 **Answer 2:** The length and structure of the URL. <br>
 **Answer 3:** The HTML structure (e.g., elements hosted under different domains).
+
+### 4. Which of the following methods were demonstrated as ways to evade feature-based detectors?
