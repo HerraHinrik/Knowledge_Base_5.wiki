@@ -66,6 +66,7 @@
 * [[5.06 Open-Source Intelligence]]
 * [[5.07 Network Scanning]]
 * [[5.08 Web Exploitation]]
+* [[5.10 Binary Exploitation]]
 * [[5.11 Defend The Flag]]
 </details>
 
