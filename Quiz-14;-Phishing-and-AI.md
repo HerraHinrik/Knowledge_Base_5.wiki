@@ -10,3 +10,5 @@
 **Answer 3:** The HTML structure (e.g., elements hosted under different domains).
 
 ### 4. Which of the following methods were demonstrated as ways to evade feature-based detectors?
+**Answer 1:** Modifying the HTML code (e.g., adding hidden text or "perturbations"). <br>
+**Answer 2:** Changing the URL (e.g., using a legitimate-sounding subdomain).
