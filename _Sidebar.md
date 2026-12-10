@@ -63,6 +63,8 @@
 * [[5.05 Privilege Escalation]]
 * [[5.06 Open-Source Intelligence]]
 * [[5.07 Network Scanning]]
+
+* [[5.11 Defend The Flag]]
 </details>
 
 <details>
