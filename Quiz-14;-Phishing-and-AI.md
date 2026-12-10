@@ -22,4 +22,4 @@
 ### 7. In the user study, each phishing page differed from its benign twin only in the logo. When participants correctly identified one as phishing, what did they say had influenced them?
 **Answer:** Reasons other than the logo
 
-
+### 8. The lecture covers phishing websites. Which of these are phishing attacks that arrive by another route?
