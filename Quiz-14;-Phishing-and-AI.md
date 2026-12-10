@@ -14,3 +14,4 @@
 **Answer 2:** Changing the URL (e.g., using a legitimate-sounding subdomain).
 
 ### 5. What is a major limitation of reference-based (visual similarity) detectors?
+**Answer:** They can only protect the brands on their own reference list.
