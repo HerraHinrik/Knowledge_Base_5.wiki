@@ -53,6 +53,7 @@
 * [[4.4 Hardening (firewall config, access control, secure coding)]]
 * [[4.5 Detection/Monitoring (log analysis with grep, awk, network sniffers)]]
 * [[4.6 Forensics/Incident Response (dd, Autopsy, Volatility, Wireshark)]] 
+* [[4.7 Usage of regular expressions in commands)]] 
 </details>
 
 <details>
