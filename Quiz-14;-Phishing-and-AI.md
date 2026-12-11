@@ -23,3 +23,6 @@
 **Answer:** Reasons other than the logo
 
 ### 8. The lecture covers phishing websites. Which of these are phishing attacks that arrive by another route?
+**Answer 1:** A phone call from someone posing as the IT desk <br>
+**Answer 2:** An email asking the reader to reply with a password <br>
+**Answer 3:** A text message with a link to a login page
