@@ -28,7 +28,7 @@
 <details>
 <summary><strong>2. Terminology Glossary</strong></summary>
 
-* [[2.0 Discription]]
+* [[2.0 Description]]
 * [[2.1 General]]
 * [[2.2 Infrastructure Security]]
 * [[2.3 Networks and Web Security]]
