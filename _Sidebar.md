@@ -30,7 +30,7 @@
 * [[2.0 Discription]]
 * [[2.1 General]]
 * [[2.2 Infrastructure Security]]
-* [[2.3 Networks and  Web Security]]
+* [[2.3 Networks and Web Security]]
 * [[2.4 AI terminology]]
 </details>
 
