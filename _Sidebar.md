@@ -90,3 +90,12 @@
 * [[Quiz 13; AI Agents]]
 * [[Quiz 14; Phishing and AI]]
 </details>
+
+<details>
+<summary><strong>7. Further Research (questions and answers)</strong></summary>
+
+* [[0.01 Details]]
+* [[1.01 Lecture 1]]
+</details>
+
+
