@@ -94,8 +94,14 @@
 <details>
 <summary><strong>7. Further Research (questions and answers)</strong></summary>
 
-* [[0.01 Details]]
-* [[1.01 Lecture 1]]
+* [[7.00 Details]]
+* [[7.01 Lecture 1]]
+* [[7.02 Lecture 2]]
+* [[7.03 Lecture 3]]
+* [[7.04 Lecture 4]]
+* [[7.05 Lecture 5]]
+* [[7.06 Lecture 6]]
+* [[7.07 Lecture 7]]
 </details>
 
 
