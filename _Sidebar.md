@@ -92,7 +92,7 @@
 </details>
 
 <details>
-<summary><strong>7. Further Research (questions and answers)</strong></summary>
+<summary><strong>7. Further Research (Reading material)</strong></summary>
 
 * [[7.00 Details]]
 * [[7.01 Lecture 1]]
