@@ -102,6 +102,13 @@
 * [[7.05 Lecture 5]]
 * [[7.06 Lecture 6]]
 * [[7.07 Lecture 7]]
+* [[7.08 Lecture 8]]
+* [[7.09 Lecture 9]]
+* [[7.10 Lecture 10]]
+* [[7.11 Lecture 11]]
+* [[7.12 Lecture 12]]
+* [[7.13 Lecture 13]]
+* [[7.14 Lecture 14]]
 </details>
 
 
