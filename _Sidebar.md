@@ -100,6 +100,7 @@
 * [[7.07 Lecture 7]]
 * [[7.08 Lecture 8]]
 * [[7.09 Lecture 9]]
+* [[7.10 Lecture 10]]
 * [[7.13 Lecture 13]]
 * [[7.14 Lecture 14]]
 </details>
