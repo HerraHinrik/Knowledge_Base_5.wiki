@@ -27,6 +27,7 @@ The Chapters are as follows:
 4. Tools & Commands Compendium
 5. Lab Sessions - Overview and explanations
 6. Quizzes
+7. Further Research (Reading material)
 
 # Reflection on Collaborations
 tbd
