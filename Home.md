@@ -50,9 +50,9 @@ Next time, we would assign lectures or chapters to members at the start.
 | Member | Main contributions |
 |---|---|
 | Andri Már Kristjánsson | Lab pages 5.05 Privilege Escalation, 5.07 Network Scanning, 5.11 Defend the Flag; 4.7 Regular expressions; the whole Further Research chapter (7.00–7.14 except 7.10) |
-| Aron Smári Sæmundsson | 1.07 Networks incl. TCP/UDP and IPv4/IPv6 subpages; extended 1.01, 1.02 and 1.08; created 1.13 AI Agents; glossary pages 2.2, 2.3, 2.4; edits to 0.1 setup page |
+| Aron Smári Sæmundsson | 1.07 Networks incl. TCP/UDP and IPv4/IPv6 subpages; extended 1.01, 1.02 and 1.08; glossary pages 2.2, 2.3, 2.4; edits to 0.1 setup page |
 | Baldur Máni Pálmason | Cleanup and revision of the notes; edits to 0.1 setup page |
-| Benno Biller | 1.10 Binary Exploitation lecture notes; 5.10 Binary Exploitation lab; extended 1.13 AI Agents; Quiz 14; 1.15 Summary; 7.10 further research; Reflection |
+| Benno Biller | 1.10 Binary Exploitation lecture notes; 5.10 Binary Exploitation lab; 1.13 AI Agents; Quiz 14; 1.15 Summary; 7.10 further research; Reflection |
 | Eric Zhou Jónsson | 1.11 Principles of Defence; 1.14 AI and Phishing |
 | Hákon Garðar Gauksson | Quiz pages 1–13 |
 | Hinrik Gylfason | Initial wiki setup: Home page, sidebar, chapter skeleton and description pages, 0.1 setup page; lecture notes 1.01–1.05, 1.08, 1.09, 1.10 and 1.10.1; 3.1 Links to concepts, 3.2 CTF Cheat Sheet; 4.1 and 4.2 command pages |
